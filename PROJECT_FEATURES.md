@@ -8,3 +8,5 @@ ord fields, including validation and error handling.
 **Status: Implemented**
 ## T-4: Implemented Dashboard page
 Creating Dashboard page
+## T-2: Sign up page
+Creating signup page.
