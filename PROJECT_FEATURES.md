@@ -10,3 +10,6 @@ ord fields, including validation and error handling.
 Creating Dashboard page
 ## T-2: Sign up page
 Creating signup page.
+## T-5: Implement Job seeker Profile page
+Job seeker profile page.
+**Status: Implemented**
